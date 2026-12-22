@@ -1,4 +1,4 @@
-### CLIP vs. LLaVA for Visual Question Answering
+#### CLIP vs. LLaVA for Visual Question Answering
 
 This project evaluates CLIP and LLaVA-1.5-7B on a balanced 500-question subset of the VQAv2 validation set.
 
